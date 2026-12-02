@@ -27,7 +27,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # See https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-mhw_w1^ml05em$sb*oma1%ov$=v%q9ir*84(y-f5qql7#qxv&n'
+SECRET_KEY = os.environ.get('DJANGO_SECRET_KEY', 'dev-only-insecure-key-change-me')
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
@@ -146,4 +146,4 @@ env = environ.Env()
 environ.Env.read_env()  # 讀取 .env 文件
 
 # 設置 OpenAI API 密鑰
-OPENAI_API_KEY = env('OPENAI_API_KEY')  # 設置 API 密鑰
+OPENAI_API_KEY = env('OPENAI_API_KEY', default=None)  # 設置 API 密鑰
