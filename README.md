@@ -1,7 +1,14 @@
 # 星座 × MBTI 個人分析網站｜後端
 
-輸入生日與 MBTI，取得星座、今日運勢與人格分析的全端網站。
-本 repo 是 **Django REST API 後端**；前端（Vue 3）請見 [zodiac-mbti-project](https://github.com/lien-123/zodiac-mbti-project)。
+本網站讓使用者輸入生日與 MBTI 類型，取得對應的星座、今日運勢與人格分析，採前後端分離架構開發。
+本 repo 是 Django REST API 後端；前端（Vue 3）請見 [zodiac-mbti-project](https://github.com/lien-123/zodiac-mbti-project)。
+
+## 專案資訊
+
+| 項目 | 內容 |
+|---|---|
+| 期間 | 2025 年 5 月 |
+| 架構 | Vue 3 前端 + Django REST Framework 後端，以 JWT 進行身分驗證 |
 
 ## 功能與 API
 | 功能 | API | 說明 |
